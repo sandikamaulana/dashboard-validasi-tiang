@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Dashboard Validasi Tiang - November 2026</title>
+    <title>Dashboard Validasi Tiang - Desember 2026</title>
     <!-- Tailwind CSS -->
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
     <!-- Chart.js -->
@@ -79,7 +79,7 @@
                 </div>
                 <div>
                     <h1 class="text-xl font-bold tracking-tight">Dashboard Validasi Tiang</h1>
-                    <p class="text-xs text-indigo-200">Realisasi Bulan November 2026 | Role: <span id="userRoleBadge" class="bg-indigo-600 px-2 py-0.5 rounded text-[10px] font-bold uppercase"></span></p>
+                    <p class="text-xs text-indigo-200">Realisasi Bulan Desember 2026 | Role: <span id="userRoleBadge" class="bg-indigo-600 px-2 py-0.5 rounded text-[10px] font-bold uppercase"></span></p>
                 </div>
             </div>
             
@@ -199,7 +199,7 @@
                         <tr>
                             <th class="p-3 border border-slate-300 font-bold sticky left-0 bg-slate-100 z-30 min-w-[140px]">SEKTOR</th>
                             <th class="p-3 border border-slate-300 font-bold text-right">SALDO</th>
-                            <th class="p-3 border border-slate-300 font-bold text-right">TARGET NOV</th>
+                            <th class="p-3 border border-slate-300 font-bold text-right">TARGET DES</th>
                             <!-- Kolom Tanggal 1 - 31 -->
                             <script>
                                 for(let i=1; i<=31; i++) {
@@ -278,49 +278,49 @@
         }
 
         let rawData = [
-            { sektor: "HSA BATU", saldo: 3679, target: 856, type: "parent" },
-            { sektor: "BTU", saldo: 2390, target: 556, type: "child" },
-            { sektor: "KPO", saldo: 1289, target: 300, type: "child" },
+            { sektor: "HSA BATU", saldo: 2578, target: 1099, type: "parent" },
+            { sektor: "BTU", saldo: 1570, target: 669, type: "child" },
+            { sektor: "KPO", saldo: 1008, target: 430, type: "child" },
             { sektor: "NTG", saldo: 0, target: 0, type: "child" },
-            { sektor: "HSA BLIMBING", saldo: 3836, target: 892, type: "parent" },
-            { sektor: "BLB", saldo: 3838, target: 892, type: "child" },
-            { sektor: "HSA BLITAR", saldo: 1260, target: 293, type: "parent" },
-            { sektor: "BLR", saldo: 467, target: 109, type: "child" },
-            { sektor: "BNU", saldo: 455, target: 106, type: "child" },
-            { sektor: "KBN", saldo: 100, target: 23, type: "child" },
-            { sektor: "LDY", saldo: 238, target: 55, type: "child" },
+            { sektor: "HSA BLIMBING", saldo: 3195, target: 1362, type: "parent" },
+            { sektor: "BLB", saldo: 3195, target: 1362, type: "child" },
+            { sektor: "HSA BLITAR", saldo: 569, target: 500, type: "parent" },
+            { sektor: "BLR", saldo: 8, target: 8, type: "child" },
+            { sektor: "BNU", saldo: 455, target: 450, type: "child" },
+            { sektor: "KBN", saldo: 0, target: 0, type: "child" },
+            { sektor: "LDY", saldo: 106, target: 42, type: "child" },
             { sektor: "PAN", saldo: 0, target: 0, type: "child" },
             { sektor: "SNT", saldo: 0, target: 0, type: "child" },
             { sektor: "WGI", saldo: 0, target: 0, type: "child" },
-            { sektor: "HSA KEPANJEN", saldo: 1695, target: 394, type: "parent" },
+            { sektor: "HSA KEPANJEN", saldo: 965, target: 500, type: "parent" },
             { sektor: "DNO", saldo: 0, target: 0, type: "child" },
-            { sektor: "GDG", saldo: 557, target: 130, type: "child" },
-            { sektor: "GKW", saldo: 500, target: 118, type: "child" },
+            { sektor: "GDG", saldo: 99, target: 99, type: "child" },
+            { sektor: "GKW", saldo: 478, target: 250, type: "child" },
             { sektor: "KEP", saldo: 0, target: 0, type: "child" },
-            { sektor: "PGK", saldo: 638, target: 148, type: "child" },
+            { sektor: "PGK", saldo: 338, target: 151, type: "child" },
             { sektor: "SBP", saldo: 0, target: 0, type: "child" },
-            { sektor: "HSA KLOJEN", saldo: 1281, target: 298, type: "parent" },
-            { sektor: "KLJ", saldo: 1281, target: 298, type: "child" },
-            { sektor: "HSA MALANG", saldo: 2838, target: 660, type: "parent" },
-            { sektor: "BRG", saldo: 465, target: 108, type: "child" },
-            { sektor: "MLG", saldo: 2176, target: 508, type: "child" },
-            { sektor: "SWJ", saldo: 197, target: 46, type: "child" },
-            { sektor: "HSA SINGOSARI", saldo: 457, target: 106, type: "parent" },
-            { sektor: "LWG", saldo: 385, target: 90, type: "child" },
-            { sektor: "PKS", saldo: 72, target: 17, type: "child" },
+            { sektor: "HSA KLOJEN", saldo: 846, target: 500, type: "parent" },
+            { sektor: "KLJ", saldo: 846, target: 500, type: "child" },
+            { sektor: "HSA MALANG", saldo: 1110, target: 750, type: "parent" },
+            { sektor: "BRG", saldo: 85, target: 85, type: "child" },
+            { sektor: "MLG", saldo: 1025, target: 665, type: "child" },
+            { sektor: "SWJ", saldo: 0, target: 0, type: "child" },
+            { sektor: "HSA SINGOSARI", saldo: 0, target: 0, type: "parent" },
+            { sektor: "LWG", saldo: 0, target: 0, type: "child" },
+            { sektor: "PKS", saldo: 0, target: 0, type: "child" },
             { sektor: "SGS", saldo: 0, target: 0, type: "child" },
             { sektor: "TMP", saldo: 0, target: 0, type: "child" },
-            { sektor: "HSA TULUNGAGUNG", saldo: 1223, target: 285, type: "parent" },
+            { sektor: "HSA TULUNGAGUNG", saldo: 262, target: 262, type: "parent" },
             { sektor: "CAT", saldo: 0, target: 0, type: "child" },
-            { sektor: "KWR", saldo: 733, target: 171, type: "child" },
-            { sektor: "NGU", saldo: 490, target: 114, type: "child" },
+            { sektor: "KWR", saldo: 237, target: 237, type: "child" },
+            { sektor: "NGU", saldo: 25, target: 25, type: "child" },
             { sektor: "TUL", saldo: 0, target: 0, type: "child" },
-            { sektor: "HSA TUREN", saldo: 2843, target: 615, type: "parent" },
+            { sektor: "HSA TUREN", saldo: 1591, target: 800, type: "parent" },
             { sektor: "APG", saldo: 0, target: 0, type: "child" },
-            { sektor: "BNR", saldo: 1122, target: 261, type: "child" },
-            { sektor: "DPT", saldo: 388, target: 86, type: "child" },
+            { sektor: "BNR", saldo: 701, target: 300, type: "child" },
+            { sektor: "DPT", saldo: 156, target: 150, type: "child" },
             { sektor: "GDI", saldo: 0, target: 0, type: "child" },
-            { sektor: "SBM", saldo: 1153, target: 268, type: "child" },
+            { sektor: "SBM", saldo: 734, target: 350, type: "child" },
             { sektor: "TUR", saldo: 0, target: 0, type: "child" }
         ];
 
